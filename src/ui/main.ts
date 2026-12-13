@@ -4,9 +4,12 @@
 import type { Equipment } from "../types";
 import { loadItems } from "../data/store";
 // CP5–CP6: import ฟังก์ชันที่ต้องใช้เพิ่ม เช่น
-// import { listAvailable, borrowItem } from "../domain/borrowRules";
-// import { saveItems } from "../data/store";
 
+// import { listAvailable, borrowItem } from "../domain/borrowRules";
+import { listAvailable, borrowItem, returnItem, removeItem, addItem } from "../domain/borrowRules";
+
+// import { saveItems } from "../data/store";
+import { saveItems } from "../data/store";
 // ผู้ยืมของแอปนี้
 const USER_ID = "ก้อง";
 
